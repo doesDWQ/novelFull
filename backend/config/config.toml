@@ -1,0 +1,14 @@
+[server]
+	host 		= '0.0.0.0'
+	port 		= '8855'
+
+[postgres]
+	host 		= 'localhost'
+	user 		= 'postgres'
+	passwrod 	= 'abc.123A'
+	dbname 		= 'novel'
+	port 		= '4352'
+
+[jwt]
+	secret 		= 'novel#@$^123'
+	contextKey  = 'user'
